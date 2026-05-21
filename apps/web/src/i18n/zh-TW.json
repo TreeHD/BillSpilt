@@ -1,0 +1,69 @@
+{
+  "app": { "name": "BillSpilt", "tagline": "出遊分帳，輕鬆對齊" },
+  "auth": {
+    "login_with_line": "用 LINE 登入",
+    "logging_in": "登入中…",
+    "logged_out": "已登出"
+  },
+  "home": {
+    "my_ledgers": "我的帳本",
+    "create_ledger": "新增帳本",
+    "empty": "還沒有帳本，先開一本吧。"
+  },
+  "ledger": {
+    "balance": "餘額",
+    "expenses": "花費",
+    "members": "成員",
+    "add_expense": "記一筆",
+    "no_expenses": "還沒有任何花費",
+    "book_currency": "帳本主幣",
+    "rate_source": "匯率來源",
+    "tab_balance": "餘額",
+    "tab_graph": "債權圖",
+    "tab_settle": "結算",
+    "tab_rates": "匯率",
+    "tab_history": "歷史",
+    "export_csv": "匯出 CSV"
+  },
+  "expense": {
+    "amount": "金額",
+    "currency": "幣別",
+    "paid_by": "付款人",
+    "split_method": "分攤方式",
+    "split_equal": "平均",
+    "split_exact": "精確",
+    "split_percent": "百分比",
+    "split_shares": "份數",
+    "note": "備註",
+    "save": "儲存",
+    "spent_at": "日期"
+  },
+  "graph": {
+    "title": "債權關係圖",
+    "simplified": "化簡",
+    "raw": "原始",
+    "balanced": "目前已平衡，無需轉帳。"
+  },
+  "settle": { "title": "結算記錄", "add": "新增結算", "empty": "還沒有結算紀錄" },
+  "rates": {
+    "title": "匯率設定",
+    "add_manual": "新增每日約定匯率",
+    "save_rate": "儲存匯率",
+    "history": "已設定匯率",
+    "recompute": "重算所有花費的書本幣金額",
+    "source_hint": "若選 VISA / Mastercard / JCB，目前 fallback 至 ECB（卡組織官方匯率將於後續版本上線）。"
+  },
+  "history": { "title": "變更歷史", "empty": "尚無紀錄", "load_more": "載入更多" },
+  "rate_source": {
+    "manual": "每日約定",
+    "ecb": "ECB 公開",
+    "visa": "VISA（測試中）",
+    "mastercard": "Mastercard（測試中）",
+    "jcb": "JCB（測試中）"
+  },
+  "common": {
+    "cancel": "取消",
+    "loading": "載入中…",
+    "saved": "已儲存"
+  }
+}

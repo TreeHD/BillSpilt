@@ -1,0 +1,39 @@
+name = "billspilt-api"
+main = "src/index.ts"
+compatibility_date = "2025-05-01"
+compatibility_flags = ["nodejs_compat"]
+
+# ───── Bindings ───────────────────────────────────────────────────────────
+[[d1_databases]]
+binding = "DB"
+database_name = "billspilt"
+# Replace with the real database_id after `wrangler d1 create billspilt`
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"
+
+[[durable_objects.bindings]]
+name = "LEDGER_ROOM"
+class_name = "LedgerRoom"
+
+[[r2_buckets]]
+binding = "RECEIPTS"
+bucket_name = "billspilt-receipts"
+
+# ───── DO migrations ──────────────────────────────────────────────────────
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["LedgerRoom"]
+
+# ───── Vars (non-secret) ──────────────────────────────────────────────────
+[vars]
+APP_ORIGIN = "http://localhost:5173"
+LINE_LOGIN_REDIRECT_URI = "http://localhost:8787/api/auth/line/callback"
+
+# Secrets (set with `wrangler secret put NAME`):
+#   SESSION_SECRET
+#   LINE_LOGIN_CHANNEL_ID
+#   LINE_LOGIN_CHANNEL_SECRET
+#   LIFF_ID
+#   LINE_BOT_CHANNEL_SECRET
+#   LINE_BOT_ACCESS_TOKEN
+#   GEMINI_API_KEY

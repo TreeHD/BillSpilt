@@ -1,0 +1,25 @@
+{
+  "name": "billspilt",
+  "private": true,
+  "version": "0.0.0",
+  "packageManager": "pnpm@9.12.0",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "db:generate": "pnpm --filter @billspilt/api db:generate",
+    "db:migrate:local": "pnpm --filter @billspilt/api db:migrate:local",
+    "db:migrate:remote": "pnpm --filter @billspilt/api db:migrate:remote",
+    "deploy:api": "pnpm --filter @billspilt/api deploy",
+    "deploy:web": "pnpm --filter @billspilt/web deploy"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.0",
+    "typescript": "^5.6.3"
+  }
+}

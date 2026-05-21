@@ -1,0 +1,36 @@
+{
+  "name": "@billspilt/web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5173",
+    "build": "vue-tsc -p tsconfig.json --noEmit && vite build",
+    "preview": "vite preview --port 5173",
+    "deploy": "wrangler pages deploy dist --project-name=billspilt-web",
+    "typecheck": "vue-tsc -p tsconfig.json --noEmit",
+    "lint": "echo 'no lint'",
+    "test": "echo 'no tests yet'"
+  },
+  "dependencies": {
+    "@billspilt/shared": "workspace:*",
+    "@line/liff": "^2.25.1",
+    "pinia": "^2.2.6",
+    "vis-network": "^9.1.9",
+    "vue": "^3.5.13",
+    "vue-i18n": "^9.14.1",
+    "vue-router": "^4.4.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.15",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.1",
+    "vite-plugin-pwa": "^0.21.1",
+    "vue-tsc": "^2.1.10",
+    "workbox-window": "^7.3.0",
+    "wrangler": "^3.87.0"
+  }
+}

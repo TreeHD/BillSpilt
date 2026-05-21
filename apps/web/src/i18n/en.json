@@ -1,0 +1,69 @@
+{
+  "app": { "name": "BillSpilt", "tagline": "Travel expenses, settled cleanly" },
+  "auth": {
+    "login_with_line": "Sign in with LINE",
+    "logging_in": "Signing in…",
+    "logged_out": "Signed out"
+  },
+  "home": {
+    "my_ledgers": "My ledgers",
+    "create_ledger": "New ledger",
+    "empty": "No ledgers yet — start one."
+  },
+  "ledger": {
+    "balance": "Balance",
+    "expenses": "Expenses",
+    "members": "Members",
+    "add_expense": "Add expense",
+    "no_expenses": "No expenses yet",
+    "book_currency": "Book currency",
+    "rate_source": "Rate source",
+    "tab_balance": "Balance",
+    "tab_graph": "Graph",
+    "tab_settle": "Settle",
+    "tab_rates": "Rates",
+    "tab_history": "History",
+    "export_csv": "Export CSV"
+  },
+  "expense": {
+    "amount": "Amount",
+    "currency": "Currency",
+    "paid_by": "Paid by",
+    "split_method": "Split",
+    "split_equal": "Equal",
+    "split_exact": "Exact",
+    "split_percent": "Percent",
+    "split_shares": "Shares",
+    "note": "Note",
+    "save": "Save",
+    "spent_at": "Date"
+  },
+  "graph": {
+    "title": "Debt graph",
+    "simplified": "Simplified",
+    "raw": "Raw",
+    "balanced": "All balanced — no transfers needed."
+  },
+  "settle": { "title": "Settlements", "add": "Add settlement", "empty": "No settlements yet" },
+  "rates": {
+    "title": "Exchange rates",
+    "add_manual": "Add daily fixed rate",
+    "save_rate": "Save rate",
+    "history": "Existing rates",
+    "recompute": "Recompute book-currency amounts",
+    "source_hint": "VISA / Mastercard / JCB fall back to ECB — card-network rates ship later."
+  },
+  "history": { "title": "Audit log", "empty": "No events yet", "load_more": "Load more" },
+  "rate_source": {
+    "manual": "Daily fixed",
+    "ecb": "ECB",
+    "visa": "VISA (beta)",
+    "mastercard": "Mastercard (beta)",
+    "jcb": "JCB (beta)"
+  },
+  "common": {
+    "cancel": "Cancel",
+    "loading": "Loading…",
+    "saved": "Saved"
+  }
+}

@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    @apply min-h-screen;
+    font-feature-settings: 'palt';
+  }
+  button {
+    @apply select-none;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center rounded-lg px-4 py-2 font-medium transition active:scale-[0.98];
+  }
+  .btn-primary {
+    @apply btn bg-line text-white hover:bg-line-dark;
+  }
+  .btn-ghost {
+    @apply btn bg-white text-ink ring-1 ring-gray-200 hover:bg-gray-50;
+  }
+  .card {
+    @apply rounded-2xl bg-white p-4 shadow-sm ring-1 ring-gray-100;
+  }
+  .input {
+    @apply w-full rounded-lg border border-gray-200 bg-white px-3 py-2 outline-none focus:border-line;
+  }
+}
